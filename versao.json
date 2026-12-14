@@ -3,10 +3,20 @@
   "mensagem": "Atualize para a versao 1.3.2 - tema natalino",
   "link": "",
   "novidades": [
-    "Tema natalino em todas as telas",
-    "Guirlanda de LEDs de ponta a ponta",
-    "Cenario com neve, arvores, presentes, bonecos e pinguins",
-    "Musica ambiente natalina com botao de ligar e desligar",
-    "Logo e icone com gorro de Papai Noel"
+    {
+      "tag": "VERSÃO 1.3.2",
+      "titulo": "Clima de Natal no app",
+      "texto": "O app inteiro entrou no clima: logo com gorro de Papai Noel, guirlanda de luzes piscando de ponta a ponta, neve caindo, bonequinho de neve, presentes e música ambiente baixinha no rodapé."
+    },
+    {
+      "tag": "VERSÃO 1.3.0",
+      "titulo": "Termos - Danlex | Claro",
+      "texto": "Nova automação: lê a planilha do formulário de admissão e gera os dois termos de uso de imagem em PDF, um por colaborador, cada um na sua pasta."
+    },
+    {
+      "tag": "VERSÃO 1.2.2",
+      "titulo": "eSocial em qualquer pasta",
+      "texto": "Salve os PDFs em qualquer pasta. Só na COLABORADORES PARA MOBILIZAR entra o modo especial: um PDF dentro da pasta de cada colaborador."
+    }
   ]
 }
