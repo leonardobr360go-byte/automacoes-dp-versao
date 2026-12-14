@@ -1,17 +1,12 @@
 {
-  "versao_atual": "1.3.0",
-  "mensagem": "Há uma nova versão do Automações DP (1.3.0). Desinstale esta e instale a nova.",
+  "versao_atual": "1.3.2",
+  "mensagem": "Atualize para a versao 1.3.2 - tema natalino",
   "link": "",
   "novidades": [
-    {
-      "tag": "VERSÃO 1.3.0",
-      "titulo": "Termos - Danlex | Claro",
-      "texto": "Nova automação: lê a planilha do formulário de admissão e gera os dois termos de uso de imagem em PDF, um por colaborador, cada um na sua pasta. Sem pasta de saída escolhida, cria “TERMOS - DANLEX & CLARO” ao lado da planilha."
-    },
-    {
-      "tag": "VERSÃO 1.2.7",
-      "titulo": "Renomeador - Kit Rescisão",
-      "texto": "Lê cada PDF do kit e renomeia como NOME - MATRÍCULA - PROJETO, usando a planilha online. Só quem está na planilha é salvo; dúvidas vão para a pasta REVISAR e os originais nunca são alterados. O leitor de texto já vai dentro do app."
-    }
+    "Tema natalino em todas as telas",
+    "Guirlanda de LEDs de ponta a ponta",
+    "Cenario com neve, arvores, presentes, bonecos e pinguins",
+    "Musica ambiente natalina com botao de ligar e desligar",
+    "Icone com gorro de Papai Noel"
   ]
 }
