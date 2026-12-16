@@ -1,30 +1,30 @@
 {
-  "versao_atual": "1.3.6",
-  "mensagem": "Atualize para a versao 1.3.6 - o botao ATUALIZAR AGORA baixa e instala sozinho",
-  "link": "https://drive.google.com/file/d/195Q0yQYIr6Zegrmhmehxl2-GrElhv8cG/view?usp=sharing",
+  "versao_atual": "1.3.7",
+  "mensagem": "Atualize para a versao 1.3.7 - atualizacao em um clique",
+  "link": "https://drive.google.com/file/d/1c6Nnbc1feNPYnF5p7fsYag2F9T0i-Na4/view?usp=sharing",
   "novidades": [
     {
-      "tag": "VERSÃO 1.3.6",
+      "tag": "VERSÃO 1.3.7",
       "titulo": "Atualização em um clique, agora funcionando",
       "texto": "O botão ATUALIZAR AGORA baixa o instalador direto do Google Drive e instala por cima da versão antiga, sem desinstalar nada."
     },
     {
-      "tag": "VERSÃO 1.3.6",
+      "tag": "VERSÃO 1.3.7",
       "titulo": "Planilha modelo para baixar",
       "texto": "No módulo Termos, o botão “Baixar planilha modelo” salva uma planilha já formatada com todas as colunas que os termos pedem, com lista de estado civil (1 a 5), lista de UF e uma aba explicando cada campo."
     },
     {
-      "tag": "VERSÃO 1.3.6",
+      "tag": "VERSÃO 1.3.7",
       "titulo": "Termo CLARO pelo projeto",
       "texto": "A planilha agora pode ter a coluna PROJETO. Quem está num projeto da CLARO recebe os dois termos (DANLEX e CLARO); quem está em qualquer outro projeto recebe só o TERMO DANLEX."
     },
     {
-      "tag": "VERSÃO 1.3.6",
+      "tag": "VERSÃO 1.3.7",
       "titulo": "Parar e voltar",
       "texto": "Botões novos no módulo Termos: PARAR interrompe o processo no fim do colaborador atual, e Voltar leva de volta à tela inicial."
     },
     {
-      "tag": "VERSÃO 1.3.6",
+      "tag": "VERSÃO 1.3.7",
       "titulo": "Planilha de pendências",
       "texto": "Ao terminar, a automação grava _pendencias.xlsx na pasta de saída, listando quem ficou sem telefone, CEP, RG, estado civil ou com CPF inválido."
     }
