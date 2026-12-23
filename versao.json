@@ -1,32 +1,32 @@
 {
-  "versao_atual": "1.3.7",
-  "mensagem": "Atualize para a versao 1.3.7 - atualizacao em um clique",
-  "link": "https://drive.google.com/file/d/13th5BintMtyFkerfUXrUFIycHP6XREn_/view?usp=sharing",
+  "versao_atual": "1.4.1",
+  "mensagem": "Atualize para a versao 1.4.1 - tema de Ano Novo e visual novo",
+  "link": "",
   "novidades": [
     {
-      "tag": "VERSÃO 1.3.7",
-      "titulo": "Atualização em um clique, agora funcionando",
-      "texto": "O botão ATUALIZAR AGORA baixa o instalador direto do Google Drive e instala por cima da versão antiga, sem desinstalar nada."
+      "tag": "VERSÃO 1.4.1",
+      "titulo": "Cara nova: tema de Ano Novo",
+      "texto": "O app inteiro ganhou o tema de Ano Novo da DanLex — dourado, branco e o vermelho da marca — com a logo no cabeçalho, fita dourada com estrelas, cards novos e telas internas mais claras."
     },
     {
-      "tag": "VERSÃO 1.3.7",
-      "titulo": "Planilha modelo para baixar",
-      "texto": "No módulo Termos, o botão “Baixar planilha modelo” salva uma planilha já formatada com todas as colunas que os termos pedem, com lista de estado civil (1 a 5), lista de UF e uma aba explicando cada campo."
+      "tag": "VERSÃO 1.4.1",
+      "titulo": "Termo DANLEX sem “MODELO DE”",
+      "texto": "O título do TERMO DANLEX agora sai como “TERMO DE AUTORIZAÇÃO DE USO DE IMAGEM – ADULTO”, sem a palavra MODELO. O TERMO CLARO foi conferido e não tinha essa palavra em nenhuma parte."
     },
     {
-      "tag": "VERSÃO 1.3.7",
+      "tag": "VERSÃO 1.4.1",
+      "titulo": "Termos com estado civil e telefone certos",
+      "texto": "O estado civil segue a ordem do eSocial (1 solteiro a 5 viúvo) e o telefone sai com DDD e número juntos, no formato (11) 99444-6398."
+    },
+    {
+      "tag": "VERSÃO 1.4.1",
       "titulo": "Termo CLARO pelo projeto",
-      "texto": "A planilha agora pode ter a coluna PROJETO. Quem está num projeto da CLARO recebe os dois termos (DANLEX e CLARO); quem está em qualquer outro projeto recebe só o TERMO DANLEX."
+      "texto": "A planilha pode ter a coluna PROJETO. Quem está num projeto da CLARO recebe os dois termos (DANLEX e CLARO); quem está em qualquer outro projeto recebe só o TERMO DANLEX."
     },
     {
-      "tag": "VERSÃO 1.3.7",
-      "titulo": "Parar e voltar",
-      "texto": "Botões novos no módulo Termos: PARAR interrompe o processo no fim do colaborador atual, e Voltar leva de volta à tela inicial."
-    },
-    {
-      "tag": "VERSÃO 1.3.7",
-      "titulo": "Planilha de pendências",
-      "texto": "Ao terminar, a automação grava _pendencias.xlsx na pasta de saída, listando quem ficou sem telefone, CEP, RG, estado civil ou com CPF inválido."
+      "tag": "VERSÃO 1.4.1",
+      "titulo": "Parar, voltar e pendências",
+      "texto": "No módulo Termos, PARAR interrompe no fim do colaborador atual e Voltar leva à tela inicial. Ao terminar, o _pendencias.xlsx lista quem ficou sem telefone, CEP, RG, estado civil ou com CPF inválido."
     }
   ]
 }
