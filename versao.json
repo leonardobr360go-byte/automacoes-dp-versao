@@ -1,33 +1,38 @@
 {
-  "versao_atual": "1.4.1",
-  "mensagem": "Atualize para a versao 1.4.1 - tema de Ano Novo e visual novo",
-  "link": "https://drive.google.com/file/d/1fMb7yw05vG6i_QtAQJzOcMTIqZuNApUy/view?usp=drive_link",
+  "versao_atual": "1.4.2",
+  "mensagem": "Atualize para a versao 1.4.2 - sem borda e sem terminal de codigo",
+  "link": "https://drive.google.com/file/d/1HCB-FsaIYFfkWja0qZS817aze0MoT11W/view?usp=drive_link",
   "novidades": [
     {
-      "tag": "VERSÃO 1.4.1",
+      "tag": "VERSÃO 1.4.2",
+      "titulo": "Tela cheia, sem borda preta",
+      "texto": "A janela do app agora ocupa a tela inteira: saiu a moldura escura em volta e o canto arredondado que apareciam sobre o fundo preto."
+    },
+    {
+      "tag": "VERSÃO 1.4.2",
+      "titulo": "Terminal de código removido",
+      "texto": "O botão “abrir terminal de código” saiu do app. No lugar dele ficou o foguetinho do brinde de Ano Novo, longe do nome do rodapé."
+    },
+    {
+      "tag": "VERSÃO 1.4.2",
       "titulo": "Cara nova: tema de Ano Novo",
-      "texto": "O app inteiro ganhou o tema de Ano Novo da DanLex — dourado, branco e o vermelho da marca — com a logo no cabeçalho, fita dourada com estrelas, cards novos e telas internas mais claras."
+      "texto": "O app inteiro está no tema de Ano Novo da DanLex — dourado, branco e o vermelho da marca — com a logo no cabeçalho, fita dourada com estrelas, cards novos e telas internas mais claras."
     },
     {
-      "tag": "VERSÃO 1.4.1",
+      "tag": "VERSÃO 1.4.2",
       "titulo": "Termo DANLEX sem “MODELO DE”",
-      "texto": "O título do TERMO DANLEX agora sai como “TERMO DE AUTORIZAÇÃO DE USO DE IMAGEM – ADULTO”, sem a palavra MODELO. O TERMO CLARO foi conferido e não tinha essa palavra em nenhuma parte."
+      "texto": "O título do TERMO DANLEX sai como “TERMO DE AUTORIZAÇÃO DE USO DE IMAGEM – ADULTO”, sem a palavra MODELO."
     },
     {
-      "tag": "VERSÃO 1.4.1",
+      "tag": "VERSÃO 1.4.2",
       "titulo": "Termos com estado civil e telefone certos",
       "texto": "O estado civil segue a ordem do eSocial (1 solteiro a 5 viúvo) e o telefone sai com DDD e número juntos, no formato (11) 99444-6398."
     },
     {
-      "tag": "VERSÃO 1.4.1",
+      "tag": "VERSÃO 1.4.2",
       "titulo": "Termo CLARO pelo projeto",
-      "texto": "A planilha pode ter a coluna PROJETO. Quem está num projeto da CLARO recebe os dois termos (DANLEX e CLARO); quem está em qualquer outro projeto recebe só o TERMO DANLEX."
-    },
-    {
-      "tag": "VERSÃO 1.4.1",
-      "titulo": "Parar, voltar e pendências",
-      "texto": "No módulo Termos, PARAR interrompe no fim do colaborador atual e Voltar leva à tela inicial. Ao terminar, o _pendencias.xlsx lista quem ficou sem telefone, CEP, RG, estado civil ou com CPF inválido."
+      "texto": "Quem está num projeto da CLARO recebe os dois termos (DANLEX e CLARO); quem está em qualquer outro projeto recebe só o TERMO DANLEX."
     }
   ],
-  "atualizado_em": "28/12/2026 08:58"
+  "atualizado_em": "28/12/2026 09:27"
 }
