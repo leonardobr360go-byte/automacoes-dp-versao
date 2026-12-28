@@ -1,7 +1,7 @@
 {
   "versao_atual": "1.4.1",
   "mensagem": "Atualize para a versao 1.4.1 - tema de Ano Novo e visual novo",
-  "link": "",
+  "link": "https://drive.google.com/file/d/1fMb7yw05vG6i_QtAQJzOcMTIqZuNApUy/view?usp=drive_link",
   "novidades": [
     {
       "tag": "VERSÃO 1.4.1",
@@ -29,5 +29,5 @@
       "texto": "No módulo Termos, PARAR interrompe no fim do colaborador atual e Voltar leva à tela inicial. Ao terminar, o _pendencias.xlsx lista quem ficou sem telefone, CEP, RG, estado civil ou com CPF inválido."
     }
   ],
-  "atualizado_em": "23/12/2026 17:25"
+  "atualizado_em": "28/12/2026 08:58"
 }
